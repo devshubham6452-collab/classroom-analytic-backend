@@ -1,0 +1,10 @@
+service:
+  port: 8091
+
+db:
+  mysqlclient:
+    user: "root"
+    pass: "root"
+    name: "quiz"
+    host: "localhost"
+    port: 3306
